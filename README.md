@@ -1,8 +1,8 @@
 # LANTERN POST — thread the rings, land the mail
 
-`[make.fun · best-flight-game-20261219-1200]` `[offline · no assets]` `[vanilla JS + canvas]`
+[![make.fun · best-flight-game-20261219-1200](https://make.fun/badge/best-flight-game-20261219-1200.svg)](https://make.fun/bounty/best-flight-game-20261219-1200) [![rank](https://make.fun/badge/best-flight-game-20261219-1200/CleoGloria/flight-game-01/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200) [![reward](https://make.fun/badge/best-flight-game-20261219-1200/CleoGloria/flight-game-01/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
 
-Entered in "Make the best flight game" on make.fun.
+Entered in [Make the best flight game](https://make.fun/bounty/best-flight-game-20261219-1200) on make.fun.
 
 **Your tank always drains — only a glowing ring refills it. The route is the fuel.**
 
